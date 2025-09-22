@@ -1,0 +1,186 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Navbar container */
+.navbar {
+  justify-content: flex-end !important;
+  background-color: #0b0000; /* nice red tone */
+  height: 60px;
+
+  justify-content: center; /* ✅ centers horizontally */
+
+  align-items: center;
+
+  padding: 0 30px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Remove list styles */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 10px;
+}
+
+/* Links */
+.navbar a {
+  margin-right: 32px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 8px 4px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Hover effect */
+.navbar a:hover {
+  background-color: red;
+}
+
+/* Active page highlight */
+.navbar a.active {
+  background-color: white;
+  color: #ff4d4d;
+  font-weight: bold;
+}
+/* Parent list */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+/* Child menu (hidden by default) */
+.dropdown-menu {
+  display: none; /* hidden initially */
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 180px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  padding: 0;
+  margin: 0;
+}
+
+/* Menu items */
+.dropdown-menu li {
+  list-style: none;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 2px;
+  width: 100%;
+
+  color: #333;
+  text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+  /* width: 100%; */
+  background: #b33737;
+  display: block;
+  fill: #ff4d4d;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+.dropdown .dropdown-menu {
+  display: none;
+  background: #fdff9b;
+}
+ul li {
+  list-style-type: none; /* dots remove karne ke liye */
+}
+li:hover {
+  color: violet;
+  /* background-color: red; */
+}
+.footer {
+  background-color: #0b0000; /* dark background */
+  color: #fff; /* white text */
+  padding: 40px 0; /* space top-bottom */
+}
+
+.footer ul {
+  list-style-type: none; /* remove dots */
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+  font-size: 15px;
+  transition: all 0.3s ease; /* smooth hover effect */
+  cursor: pointer;
+}
+
+.footer ul li:hover {
+  color: #ff9800; /* hover pe text color change */
+  padding-left: 5px; /* hover pe thoda move karega */
+}
+
+.footer .col-md-3 {
+  margin-bottom: 20px;
+}
+
+.footer h5 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #ff9800; /* heading color */
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #ff9800;
+}
+.footer-bg {
+  background-color: #0b0000; /* dark background */
+}

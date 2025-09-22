@@ -1,0 +1,24 @@
+// // wihout root vrariable not change in js
+
+// $primary-color: rgb(38, 24, 168);
+// $secondary-color: #b35f1f;
+// $font-size: 24px;
+
+// .container {
+//   text-align: center;
+//   padding: 20px;
+
+//  h1 {
+//     // color: $primary-color;
+//     color: $secondary-color;
+//     font-size: $font-size;
+//   }
+// }
+
+
+// root vrariable change in js/* App.scss */
+$primary-color: rgb(192, 217, 31);
+
+.container h1 {
+  color: $primary-color;
+}
